@@ -1,0 +1,2451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf4e8" />
+  <title>Patrik — Кафе на берегу Чёрного моря | Новороссийск</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta name="description" content="Атмосферное кафе «Patrik» на берегу Чёрного моря в центре Новороссийска. Завтраки, черноморская и европейская кухня, авторские десерты и домашнее мороженое. Ул. Губернского, 2/2. Бронь: +7 (988) 320-30-30, +7 (965) 465-01-32." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #faf4e8;
+      --bg-elevated: #fffdf8;
+      --bg-card: rgba(255, 252, 246, 0.88);
+      --text: #241e19;
+      --text-muted: #695f55;
+      --booth: #b92b27;
+      --booth-hover: #cf3631;
+      --booth-soft: rgba(185, 43, 39, 0.10);
+      --sea: #2a6c7b;
+      --sea-mid: #4e90a0;
+      --sea-light: #cfe4e8;
+      --sand-gold: #c89a5b;
+      --border: rgba(94, 74, 52, 0.15);
+      --border-strong: rgba(185, 43, 39, 0.32);
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --container: 1180px;
+      --header-h: 82px;
+      --transition: 0.25s ease;
+      --paper-grain: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%3E%0A%20%20%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.82%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22/%3E%3C/filter%3E%0A%20%20%3Crect%20width%3D%22180%22%20height%3D%22180%22%20filter%3D%22url%28%23n%29%22%20opacity%3D%220.065%22/%3E%0A%3C/svg%3E");
+      --linen-weave: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%0A%20%20%3Cpath%20d%3D%22M0%2012h24M12%200v24%22%20stroke%3D%22%238a6d4b%22%20stroke-opacity%3D%220.055%22%20stroke-width%3D%220.7%22/%3E%0A%20%20%3Ccircle%20cx%3D%226%22%20cy%3D%226%22%20r%3D%220.6%22%20fill%3D%22%237c6042%22%20fill-opacity%3D%220.08%22/%3E%0A%20%20%3Ccircle%20cx%3D%2218%22%20cy%3D%2218%22%20r%3D%220.6%22%20fill%3D%22%232a6c7b%22%20fill-opacity%3D%220.06%22/%3E%0A%3C/svg%3E");
+      --menu-doodles: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22360%22%20viewBox%3D%220%200%20360%20360%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%3Cg%20stroke%3D%22%237c5d3b%22%20stroke-width%3D%221.35%22%20opacity%3D%220.58%22%3E%0A%20%20%20%20%3C%21--%20Coffee%20cup%20with%20steam%20%28top-left%29%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%2834%2C26%29%20rotate%28-8%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M6%2018h26v13a11%2011%200%200%201-11%2011h-4A11%2011%200%200%201%206%2031V18z%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M32%2021h4a5%205%200%200%201%200%2010h-4%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M2%2045h34%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M13%2013c0-3%203-3%203-6M20%2012c0-3%203-3%203-6M27%2013c0-3%203-3%203-6%22%20opacity%3D%220.75%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Croissant%20%28top-center%29%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28152%2C20%29%20rotate%289%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M8%2028c4-12%2016-18%2028-14%2010%203%2016%2011%2018%2020-8%204-16%204-24%201-8-2-15-4-22-7z%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M18%2016c-1%206-1%2011%201%2016M29%2014c-1%207-1%2013%201%2019M40%2018c-2%206-3%2010-2%2015%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Ice%20cream%20cone%20%28top-right%29%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28274%2C24%29%20rotate%28-11%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M12%2024l12%2028%2012-28z%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M16%2032l12%204M18%2040l8%203%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M10%2024a8%208%200%200%201%206-12%209%209%200%200%201%2016%200%208%208%200%200%201%206%2012z%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2224%22%20cy%3D%227%22%20r%3D%222.5%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Plate%20with%20fork%20%26%20knife%20%28middle-left%29%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%2828%2C142%29%20rotate%286%29%22%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2226%22%20cy%3D%2224%22%20r%3D%2216%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2226%22%20cy%3D%2224%22%20r%3D%2210.5%22%20opacity%3D%220.65%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M4%2010v11M1%2010v7a3%203%200%200%200%206%200v-7M4%2021v17%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M48%2010v28M48%2010c4%202%204%2010%200%2014%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Cheesecake%20slice%20with%20berry%20%28center%29%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28158%2C138%29%20rotate%28-7%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M6%2034h38V20L12%2012%206%2034z%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M6%2027h38%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M12%2012l32%208%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2224%22%20cy%3D%2211%22%20r%3D%223.5%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M27%209c3-2%206-1%207%202-3%201-5%201-7-2z%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Lemonade%20glass%20with%20straw%20%26%20citrus%20%28middle-right%29%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28278%2C136%29%20rotate%288%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M10%2014h24l-3%2032H13L10%2014z%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M12%2024h20%22%20opacity%3D%220.7%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M26%204l-4%2036%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2233%22%20cy%3D%2214%22%20r%3D%226%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M33%208v12M27%2014h12%22%20opacity%3D%220.65%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Wine%20/%20cocktail%20glass%20%28bottom-left%29%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%2846%2C258%29%20rotate%28-10%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M10%208h22l-2%2013a9%209%200%200%201-18%200L10%208z%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M12%2016h18%22%20opacity%3D%220.65%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M21%2029v16M13%2045h16%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Small%20cloche%20/%20hot%20dish%20with%20steam%20%28bottom-center%29%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28152%2C256%29%20rotate%285%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M6%2034h42%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M10%2034a17%2017%200%200%201%2034%200%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2227%22%20cy%3D%2214%22%20r%3D%222.5%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M20%209c0-2.5%202.5-2.5%202.5-5M32%209c0-2.5%202.5-2.5%202.5-5%22%20opacity%3D%220.7%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Stack%20of%20syrniki%20/%20pancakes%20with%20berry%20%28bottom-right%29%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28268%2C262%29%20rotate%28-6%29%22%3E%0A%20%20%20%20%20%20%3Cellipse%20cx%3D%2226%22%20cy%3D%2234%22%20rx%3D%2218%22%20ry%3D%225%22/%3E%0A%20%20%20%20%20%20%3Cellipse%20cx%3D%2226%22%20cy%3D%2227%22%20rx%3D%2216%22%20ry%3D%224.5%22/%3E%0A%20%20%20%20%20%20%3Cellipse%20cx%3D%2226%22%20cy%3D%2220%22%20rx%3D%2214%22%20ry%3D%224%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2224%22%20cy%3D%2214%22%20r%3D%222.6%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2229%22%20cy%3D%2215%22%20r%3D%222.2%22/%3E%0A%20%20%20%20%3C/g%3E%0A%20%20%3C/g%3E%0A%0A%20%20%3C%21--%20Coastal%20accents%20in%20muted%20sea-teal%20--%3E%0A%20%20%3Cg%20stroke%3D%22%232a6c7b%22%20stroke-width%3D%221.3%22%20opacity%3D%220.5%22%3E%0A%20%20%20%20%3C%21--%20Black%20Sea%20fish%20/%20barabulka%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%2896%2C82%29%20rotate%28-12%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M6%2016c8-9%2022-9%2032%200-10%209-24%209-32%200z%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M38%2016l9-7v14l-9-7z%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2214%22%20cy%3D%2214.5%22%20r%3D%221.2%22%20fill%3D%22%232a6c7b%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M20%2011c2%203%202%207%200%2010%22%20opacity%3D%220.7%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Mussel%20/%20scallop%20shell%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28222%2C82%29%20rotate%2814%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M8%2026c-3-10%204-20%2014-20s17%2010%2014%2020l-14%206-14-6z%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M22%206v26M14%209l8%2023M30%209l-8%2023%22%20opacity%3D%220.7%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Citrus%20wedge%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28100%2C204%29%20rotate%2818%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M6%2016a16%2016%200%200%201%2032%200z%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M22%2016V4M22%2016l-10-8M22%2016l10-8%22%20opacity%3D%220.7%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Little%20sea%20wave%20%26%20rosemary%20twig%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28216%2C204%29%20rotate%28-8%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M4%2016c6-6%2012%206%2018%200s12%206%2018%200%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M8%2023c5-4%2010%204%2015%200s10%204%2015%200%22%20opacity%3D%220.65%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Little%20shell%20/%20shrimp%20accent%20near%20bottom%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28106%2C316%29%20rotate%28-14%29%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M8%2020c0-10%2010-16%2020-12%206%202%208%209%204%2013-3%203-8%202-10-1%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M16%209l2%207M24%209l-1%206M11%2016l6%202%22%20opacity%3D%220.7%22/%3E%0A%20%20%20%20%3C/g%3E%0A%0A%20%20%20%20%3C%21--%20Tiny%20coffee%20bean%20/%20herb%20sprig%20near%20bottom-right%20--%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate%28228%2C314%29%20rotate%2810%29%22%3E%0A%20%20%20%20%20%20%3Cellipse%20cx%3D%2214%22%20cy%3D%2214%22%20rx%3D%227%22%20ry%3D%2210%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M14%205c-3%205%203%2013%200%2018%22/%3E%0A%20%20%20%20%3C/g%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E");
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+      touch-action: manipulation;
+      transition: color var(--transition), border-color var(--transition), background-color var(--transition);
+      -webkit-tap-highlight-color: rgba(185, 43, 39, 0.14);
+    }
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: rgba(185, 43, 39, 0.14);
+    }
+    .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+    section[id] { scroll-margin-top: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 10px); }
+
+    /* Ambient warm coastal background + optional bg1-3.png crossfade */
+    .bg-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 85% 65% at 80% 15%, rgba(255, 224, 172, 0.65), transparent 60%),
+        radial-gradient(ellipse 90% 55% at 20% 95%, rgba(164, 210, 218, 0.42), transparent 62%),
+        linear-gradient(180deg, #fcf7ee 0%, #f7efe0 55%, #eef4f4 100%);
+      pointer-events: none;
+    }
+    .bg-slide {
+      position: absolute;
+      inset: -4%;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: 0;
+      z-index: 1;
+      will-change: opacity, transform;
+      transition: opacity 2.8s cubic-bezier(0.4, 0, 0.2, 1);
+      transform: scale(1.03);
+    }
+    .bg-slide.is-prev { z-index: 1; opacity: 0; }
+    .bg-slide.is-active { z-index: 2; opacity: 1; }
+    .bg-slide[data-slide="0"].is-zooming { animation: kenBurnsA 11s ease-out forwards; }
+    .bg-slide[data-slide="1"].is-zooming { animation: kenBurnsB 11s ease-out forwards; }
+    .bg-slide[data-slide="2"].is-zooming { animation: kenBurnsC 11s ease-out forwards; }
+    @keyframes kenBurnsA { 0% { transform: scale(1.02) translate3d(0%, 0%, 0); } 100% { transform: scale(1.09) translate3d(-1%, -0.7%, 0); } }
+    @keyframes kenBurnsB { 0% { transform: scale(1.08) translate3d(0.9%, 0.4%, 0); } 100% { transform: scale(1.02) translate3d(-0.7%, -0.4%, 0); } }
+    @keyframes kenBurnsC { 0% { transform: scale(1.02) translate3d(-0.7%, 0.5%, 0); } 100% { transform: scale(1.09) translate3d(0.9%, -0.5%, 0); } }
+
+    .bg-shimmer {
+      position: absolute;
+      inset: -20%;
+      z-index: 3;
+      background:
+        radial-gradient(circle at 22% 24%, rgba(255, 226, 174, 0.48), transparent 48%),
+        radial-gradient(circle at 82% 74%, rgba(124, 186, 198, 0.26), transparent 52%),
+        radial-gradient(circle at 52% 45%, rgba(255, 248, 236, 0.36), transparent 60%);
+      mix-blend-mode: soft-light;
+      animation: coastalShimmer 16s ease-in-out infinite alternate;
+      will-change: transform, opacity;
+    }
+    @keyframes coastalShimmer {
+      0%   { transform: translate3d(-2%, -2%, 0) scale(1); opacity: 0.72; }
+      50%  { transform: translate3d(2%, 2%, 0) scale(1.05); opacity: 1; }
+      100% { transform: translate3d(3%, -2%, 0) scale(1.01); opacity: 0.8; }
+    }
+    .bg-veil {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      background-image:
+        var(--paper-grain),
+        radial-gradient(ellipse at center, rgba(250, 243, 231, 0.56) 0%, rgba(242, 232, 214, 0.80) 100%),
+        linear-gradient(180deg, rgba(249, 242, 229, 0.68) 0%, rgba(247, 239, 225, 0.52) 45%, rgba(232, 241, 241, 0.76) 100%);
+      background-size: 180px 180px, cover, cover;
+    }
+
+    #seaGlintCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+    .scroll-progress {
+      position: fixed;
+      top: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+      left: 0;
+      width: 0%;
+      height: 3px;
+      z-index: 120;
+      background: linear-gradient(90deg, var(--sea), var(--sand-gold), var(--booth));
+      pointer-events: none;
+      transition: width 0.08s linear;
+    }
+
+    main, .footer, .footer-wave-cap { position: relative; z-index: 3; }
+
+    /* Typography */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--sea);
+      margin-bottom: 14px;
+    }
+    .eyebrow::before {
+      content: '';
+      width: 18px;
+      height: 1.5px;
+      background: linear-gradient(90deg, var(--booth), var(--sand-gold));
+      display: inline-block;
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(2.15rem, 4.4vw, 3.45rem);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: 0.015em;
+      color: var(--text);
+    }
+
+    /* Buttons */
+    .btn {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 28px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      border: 1px solid var(--booth);
+      white-space: nowrap;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.35s ease,
+                  border-color 0.3s ease,
+                  background-color 0.3s ease,
+                  color 0.3s ease;
+    }
+    .btn::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      left: -120%;
+      width: 58%;
+      height: 140%;
+      background: linear-gradient(105deg, transparent 20%, rgba(255, 250, 240, 0.46) 50%, transparent 80%);
+      transform: skewX(-22deg);
+      transition: left 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .btn:hover::before { left: 150%; }
+    .btn-primary {
+      background: linear-gradient(135deg, #b92b27 0%, #cf3b31 100%);
+      color: #fffdf8;
+      box-shadow: 0 8px 22px rgba(185, 43, 39, 0.25);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #c9322d 0%, #df453a 100%);
+      border-color: #cf3631;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(185, 43, 39, 0.35);
+    }
+    .btn-outline {
+      background-color: rgba(255, 253, 248, 0.84);
+      color: var(--text);
+      border-color: rgba(42, 108, 123, 0.36);
+    }
+    .btn-outline:hover {
+      border-color: var(--sea);
+      color: var(--sea);
+      transform: translateY(-2px);
+      background-color: rgba(42, 108, 123, 0.06);
+      box-shadow: 0 8px 20px rgba(42, 108, 123, 0.14);
+    }
+
+    /* Header */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background-color: rgba(252, 248, 240, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.35s ease, box-shadow 0.35s ease;
+    }
+    .header.is-scrolled {
+      background-color: rgba(255, 253, 248, 0.95);
+      box-shadow: 0 8px 28px rgba(46, 36, 24, 0.08);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; }
+    .brand-logo-wrap {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #fffdf8, #f4ead8);
+      border: 1px solid rgba(185, 43, 39, 0.28);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(46, 36, 24, 0.08);
+    }
+    .brand-logo { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .brand-monogram {
+      font-family: var(--serif);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--booth);
+      line-height: 1;
+      display: none;
+    }
+    .brand-logo-wrap.is-fallback .brand-logo { display: none; }
+    .brand-logo-wrap.is-fallback .brand-monogram { display: block; }
+
+    .brand-text { display: flex; flex-direction: column; line-height: 1.06; }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+    .brand-sub {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--sea);
+      margin-top: 2px;
+    }
+
+    .nav { display: flex; align-items: center; gap: 26px; }
+    .nav a {
+      position: relative;
+      padding: 6px 0;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--booth), var(--sea), transparent);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav a:hover, .nav a.is-current { color: var(--booth); }
+    .nav a:hover::after, .nav a.is-current::after { transform: scaleX(1); }
+
+    .header-actions { display: flex; align-items: center; gap: 16px; }
+    .header-phone { font-size: 13.5px; font-weight: 600; letter-spacing: 0.03em; color: var(--text); white-space: nowrap; }
+    .header-phone:hover { color: var(--booth); }
+    .header-btn { padding: 11px 20px; font-size: 11px; }
+    .header-call-icon {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      color: var(--booth);
+      background-color: rgba(255, 253, 248, 0.9);
+      flex-shrink: 0;
+    }
+
+    .burger { display: none; flex-direction: column; gap: 5px; width: 28px; padding: 4px 0; }
+    .burger span { display: block; height: 1.5px; width: 100%; background-color: var(--text); transition: transform var(--transition), opacity var(--transition); }
+    .burger.is-open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .burger.is-open span:nth-child(2) { opacity: 0; }
+    .burger.is-open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    /* Mobile drawer */
+    .mobile-menu {
+      display: flex;
+      position: fixed;
+      inset: calc(var(--header-h) + env(safe-area-inset-top, 0px)) 0 0 0;
+      z-index: 99;
+      padding: 32px 24px calc(32px + env(safe-area-inset-bottom, 0px));
+      border-top: 1px solid var(--border);
+      flex-direction: column;
+      justify-content: space-between;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-10px);
+      transition: opacity 0.28s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.28s ease;
+      overflow-y: auto;
+      background-color: rgba(252, 248, 240, 0.98);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+    .mobile-menu.open { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); }
+    .mobile-nav { display: flex; flex-direction: column; gap: 18px; }
+    .mobile-nav a {
+      font-family: var(--serif);
+      font-size: 29px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      color: var(--text);
+    }
+    .mobile-footer { display: flex; flex-direction: column; gap: 10px; }
+    .mobile-phones { display: flex; flex-direction: column; gap: 4px; margin-bottom: 4px; }
+    .mobile-phones a { font-size: 16px; font-weight: 600; color: var(--text); }
+
+    /* HERO with animated Black Sea waves & Red Telephone Booth (ONLY here) */
+    .hero {
+      position: relative;
+      padding: 132px 0 118px;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero-card {
+      position: relative;
+      z-index: 2;
+      border: 1px solid rgba(200, 154, 91, 0.36);
+      border-radius: 26px;
+      padding: clamp(30px, 5vw, 60px);
+      background-image:
+        var(--paper-grain),
+        var(--linen-weave),
+        linear-gradient(155deg, rgba(253, 248, 239, 0.92) 0%, rgba(246, 237, 222, 0.92) 66%, rgba(229, 241, 243, 0.90) 100%);
+      background-size: 180px 180px, 24px 24px, cover;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 28px 72px rgba(42, 54, 60, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 36px;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+    .hero-copy { display: flex; flex-direction: column; align-items: flex-start; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background-color: rgba(42, 108, 123, 0.09);
+      border: 1px solid rgba(42, 108, 123, 0.22);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--sea);
+      margin-bottom: 18px;
+    }
+    .hero-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--booth);
+      box-shadow: 0 0 0 4px rgba(185, 43, 39, 0.16);
+    }
+    .hero-title {
+      font-family: var(--serif);
+      font-size: clamp(3.3rem, 7.6vw, 6rem);
+      font-weight: 700;
+      line-height: 0.95;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    .hero-subtitle {
+      font-family: var(--serif);
+      font-size: clamp(1.3rem, 2.6vw, 1.85rem);
+      font-style: italic;
+      font-weight: 600;
+      color: var(--booth);
+      margin-bottom: 20px;
+    }
+    .hero-lead {
+      font-size: clamp(1rem, 1.65vw, 1.12rem);
+      color: var(--text-muted);
+      max-width: 560px;
+      margin-bottom: 30px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* Interactive Red Telephone Booth showcase in Hero ONLY */
+    .booth-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 14px 10px;
+      cursor: pointer;
+    }
+    .booth-sun {
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      top: 12px;
+      background: radial-gradient(circle, rgba(255, 214, 138, 0.72) 0%, rgba(242, 184, 102, 0.28) 54%, transparent 74%);
+      animation: sunPulse 6.5s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    @keyframes sunPulse {
+      0%   { transform: scale(0.95); opacity: 0.78; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+    .booth-svg {
+      position: relative;
+      z-index: 2;
+      width: clamp(165px, 20vw, 220px);
+      height: auto;
+      filter: drop-shadow(0 18px 26px rgba(68, 30, 24, 0.22));
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+    }
+    .booth-stage:hover .booth-svg {
+      transform: translateY(-6px) scale(1.025);
+      filter: drop-shadow(0 24px 34px rgba(185, 43, 39, 0.28));
+    }
+    .booth-window-glow {
+      transition: opacity 0.4s ease;
+      animation: boothLamp 4.2s ease-in-out infinite alternate;
+    }
+    .booth-stage:hover .booth-window-glow { opacity: 1; }
+    @keyframes boothLamp {
+      0%   { opacity: 0.74; }
+      100% { opacity: 0.96; }
+    }
+    .booth-ring-badge {
+      position: relative;
+      z-index: 3;
+      margin-top: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      background-color: rgba(255, 253, 248, 0.92);
+      border: 1px solid rgba(185, 43, 39, 0.28);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--booth);
+      box-shadow: 0 8px 20px rgba(46, 36, 24, 0.08);
+      transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    }
+    .booth-stage:hover .booth-ring-badge {
+      background-color: var(--booth);
+      color: #fffdf8;
+      transform: translateY(-2px);
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding-top: 26px;
+      border-top: 1px solid var(--border);
+    }
+    .meta-item { display: flex; flex-direction: column; gap: 4px; }
+    .meta-label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--sea); }
+    .meta-value { font-size: 15.5px; font-weight: 600; color: var(--text); }
+    .meta-sub { font-size: 13px; color: var(--text-muted); }
+
+    /* Animated Black Sea waves at bottom of Hero (seamless periodic drift + swell + foam + caustics) */
+    .sea-waves-hero {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 136px;
+      z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .sea-waves-hero::before {
+      content: '';
+      position: absolute;
+      inset: 22px 0 0 0;
+      background:
+        radial-gradient(ellipse 35% 60% at 22% 70%, rgba(255, 240, 200, 0.32), transparent 70%),
+        radial-gradient(ellipse 40% 60% at 75% 65%, rgba(162, 222, 232, 0.35), transparent 72%);
+      animation: waterCaustics 7.5s ease-in-out infinite alternate;
+      z-index: 2;
+    }
+    .sea-wave-track {
+      position: absolute;
+      inset: 0;
+      will-change: transform;
+    }
+    .sea-wave-track--1 { animation: waveSwellA 6.2s ease-in-out infinite alternate; z-index: 1; }
+    .sea-wave-track--2 { animation: waveSwellB 4.9s ease-in-out infinite alternate; z-index: 2; }
+    .sea-wave-track--3 { animation: waveSwellA 3.8s ease-in-out infinite alternate; z-index: 3; }
+    .sea-waves-svg {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 200%;
+      height: 100%;
+      will-change: transform;
+    }
+    .wave-layer-1 { animation: waveDrift 16s linear infinite; opacity: 0.44; }
+    .wave-layer-2 { animation: waveDriftReverse 11.5s linear infinite; opacity: 0.62; }
+    .wave-layer-3 { animation: waveDrift 8.2s linear infinite; opacity: 0.96; }
+    .wave-foam-stroke {
+      stroke: rgba(255, 253, 246, 0.72);
+      stroke-width: 2.6;
+      fill: none;
+      stroke-dasharray: 18 14 42 18;
+      animation: foamShimmer 4.5s ease-in-out infinite alternate;
+    }
+    @keyframes waveDrift {
+      0%   { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    @keyframes waveDriftReverse {
+      0%   { transform: translate3d(-50%, 0, 0); }
+      100% { transform: translate3d(0, 0, 0); }
+    }
+    @keyframes waveSwellA {
+      0%   { transform: translateY(0px); }
+      100% { transform: translateY(-7px); }
+    }
+    @keyframes waveSwellB {
+      0%   { transform: translateY(-5px); }
+      100% { transform: translateY(4px); }
+    }
+    @keyframes foamShimmer {
+      0%   { opacity: 0.35; }
+      100% { opacity: 0.88; }
+    }
+    @keyframes waterCaustics {
+      0%   { transform: translate3d(-3%, 2px, 0) scale(1); opacity: 0.55; }
+      50%  { transform: translate3d(3%, -3px, 0) scale(1.04); opacity: 0.92; }
+      100% { transform: translate3d(-1%, 1px, 0) scale(1.01); opacity: 0.68; }
+    }
+
+    .hero-anim {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: heroFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-anim-1 { animation-delay: 0.06s; }
+    .hero-anim-2 { animation-delay: 0.16s; }
+    .hero-anim-3 { animation-delay: 0.28s; }
+    .hero-anim-4 { animation-delay: 0.40s; }
+    .hero-anim-5 { animation-delay: 0.52s; }
+    @keyframes heroFadeUp { to { opacity: 1; transform: translateY(0); } }
+
+    /* Sections with tactile warm sandstone/paper texture instead of plain white */
+    .section {
+      padding: 92px 0;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+      background-color: #f6eedf;
+      background-image:
+        var(--paper-grain),
+        radial-gradient(ellipse 80% 55% at 15% 12%, rgba(255, 248, 234, 0.75), transparent 65%),
+        radial-gradient(ellipse 75% 55% at 88% 88%, rgba(214, 233, 236, 0.38), transparent 65%),
+        linear-gradient(180deg, rgba(248, 241, 228, 0.86) 0%, rgba(244, 236, 221, 0.88) 100%);
+      background-size: 180px 180px, cover, cover, cover;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    /* Menu section with warm parchment texture & small outline dish illustrations */
+    .section#menu {
+      overflow: hidden;
+      background-color: #f8f1e4;
+      background-image:
+        var(--paper-grain),
+        radial-gradient(ellipse 90% 60% at 50% 0%, rgba(255, 249, 238, 0.78), transparent 70%),
+        linear-gradient(180deg, rgba(250, 244, 233, 0.92) 0%, rgba(245, 236, 221, 0.93) 100%);
+      background-size: 180px 180px, cover, cover;
+    }
+    .section#menu::before {
+      content: '';
+      position: absolute;
+      inset: -40px;
+      z-index: 0;
+      background-image: var(--menu-doodles);
+      background-size: 340px 340px;
+      background-repeat: repeat;
+      opacity: 0.24;
+      pointer-events: none;
+      animation: menuDoodleFloat 28s ease-in-out infinite alternate;
+      -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.9) 7%, rgba(0, 0, 0, 0.95) 93%, transparent 100%);
+      mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.9) 7%, rgba(0, 0, 0, 0.95) 93%, transparent 100%);
+    }
+    @keyframes menuDoodleFloat {
+      0%   { transform: translate3d(0px, 0px, 0); }
+      100% { transform: translate3d(-24px, -18px, 0); }
+    }
+    .section#menu > .container { position: relative; z-index: 2; }
+
+    .section#reviews {
+      position: relative;
+      overflow: hidden;
+      background-color: #f4ece0;
+      background-image:
+        var(--paper-grain),
+        linear-gradient(165deg, rgba(248, 240, 227, 0.90) 0%, rgba(230, 242, 244, 0.88) 100%);
+      background-size: 180px 180px, cover;
+    }
+    .reviews-foreground { position: relative; z-index: 2; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 46px;
+      flex-wrap: wrap;
+    }
+    .section-note { max-width: 450px; font-size: 14.5px; color: var(--text-muted); }
+
+    /* Scroll-triggered text & card reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translate3d(0, 32px, 0);
+      filter: blur(4px);
+      transition:
+        opacity 0.82s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.82s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform, filter;
+    }
+    .reveal.reveal-scale { transform: translate3d(0, 28px, 0) scale(0.96); }
+    .reveal.reveal-left { transform: translate3d(-26px, 16px, 0); }
+    .reveal.reveal-right { transform: translate3d(26px, 16px, 0); }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+      filter: blur(0);
+    }
+    /* Staggered text emergence inside section headers & cards */
+    .section-head.reveal .eyebrow,
+    .section-head.reveal .section-title,
+    .section-head.reveal .section-note,
+    .section-head.reveal .reviews-summary {
+      opacity: 0;
+      transform: translate3d(0, 22px, 0);
+      filter: blur(3px);
+      transition:
+        opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.76s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.65s ease;
+    }
+    .section-head.reveal.is-visible .eyebrow {
+      opacity: 1; transform: translate3d(0, 0, 0); filter: blur(0); transition-delay: 0.04s;
+    }
+    .section-head.reveal.is-visible .section-title {
+      opacity: 1; transform: translate3d(0, 0, 0); filter: blur(0); transition-delay: 0.14s;
+    }
+    .section-head.reveal.is-visible .section-note,
+    .section-head.reveal.is-visible .reviews-summary {
+      opacity: 1; transform: translate3d(0, 0, 0); filter: blur(0); transition-delay: 0.25s;
+    }
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.17s; }
+    .reveal-delay-3 { transition-delay: 0.26s; }
+    .reveal-delay-4 { transition-delay: 0.34s; }
+
+    /* Atmosphere & Sea Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .info-card {
+      position: relative;
+      padding: 34px 28px;
+      border-radius: 18px;
+      border: 1px solid rgba(154, 126, 92, 0.22);
+      background-color: #fbf5ea;
+      background-image: var(--paper-grain), var(--linen-weave), linear-gradient(160deg, rgba(255, 252, 245, 0.92), rgba(248, 240, 227, 0.88));
+      background-size: 180px 180px, 24px 24px, cover;
+      box-shadow: 0 12px 32px rgba(42, 54, 60, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+    }
+    .icon-wave-line {
+      animation: iconWaveSway 3.4s ease-in-out infinite alternate;
+      transform-origin: center;
+    }
+    .icon-wave-line--2 {
+      animation-delay: -1.5s;
+    }
+    @keyframes iconWaveSway {
+      0%   { transform: translateX(-1.5px) translateY(0px); }
+      100% { transform: translateX(1.5px) translateY(-1px); }
+    }
+    .info-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(42, 108, 123, 0.38);
+      box-shadow: 0 18px 42px rgba(42, 108, 123, 0.12);
+    }
+    .info-card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      background-color: rgba(42, 108, 123, 0.10);
+      color: var(--sea);
+    }
+    .info-card.is-warm-accent .info-card-icon {
+      background-color: rgba(200, 154, 91, 0.16);
+      color: #9b6c2c;
+    }
+    .info-card-title {
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+      line-height: 1.15;
+    }
+    .info-card-text { font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+
+    /* Sea Horizon Banner inside About — animated living water caustics + double wave layers */
+    .sea-horizon-card {
+      margin-top: 28px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(42, 108, 123, 0.26);
+      background: linear-gradient(135deg, #215765 0%, #357989 48%, #4d91a0 76%, #d5a363 132%);
+      color: #fffdf8;
+      padding: clamp(26px, 4vw, 42px) clamp(26px, 4vw, 42px) clamp(44px, 5vw, 56px);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+      box-shadow: 0 18px 44px rgba(34, 78, 90, 0.20);
+    }
+    .sea-horizon-card::before {
+      content: '';
+      position: absolute;
+      inset: -30%;
+      background:
+        radial-gradient(ellipse 42% 32% at 24% 38%, rgba(255, 240, 200, 0.22), transparent 68%),
+        radial-gradient(ellipse 46% 36% at 76% 62%, rgba(164, 226, 236, 0.24), transparent 70%);
+      animation: waterCaustics 8s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    .sea-horizon-card::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 36px;
+      opacity: 0.34;
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 28' preserveAspectRatio='none'%3E%3Cpath d='M0 14 Q 40 2 80 14 T 160 14 V 28 H 0 Z' fill='%23ffffff' fill-opacity='0.7'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 28' preserveAspectRatio='none'%3E%3Cpath d='M0 18 Q 40 8 80 18 T 160 18 V 28 H 0 Z' fill='%23bfe4ea' fill-opacity='0.55'/%3E%3C/svg%3E");
+      background-size: 180px 32px, 230px 36px;
+      background-repeat: repeat-x, repeat-x;
+      background-position: 0 bottom, 90px bottom;
+      animation: dualWaveScroll 9.5s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes dualWaveScroll {
+      0%   { background-position: 0px bottom, 0px bottom; }
+      100% { background-position: 180px bottom, -230px bottom; }
+    }
+    @keyframes miniWaveScroll {
+      0%   { background-position-x: 0; }
+      100% { background-position-x: 160px; }
+    }
+    .sea-horizon-title {
+      font-family: var(--serif);
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      font-weight: 600;
+      margin-bottom: 6px;
+      position: relative;
+      z-index: 1;
+    }
+    .sea-horizon-text {
+      font-size: 14.5px;
+      color: rgba(255, 253, 248, 0.88);
+      max-width: 640px;
+      position: relative;
+      z-index: 1;
+    }
+    .sea-pill-list { display: flex; flex-wrap: wrap; gap: 8px; position: relative; z-index: 1; }
+    .sea-pill {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      background-color: rgba(255, 253, 248, 0.16);
+      border: 1px solid rgba(255, 253, 248, 0.34);
+      backdrop-filter: blur(6px);
+    }
+
+    /* Menu — clean gastronomic layout WITHOUT prices */
+    .menu-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 38px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .menu-tab {
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      background-color: rgba(255, 253, 248, 0.85);
+      border: 1px solid var(--border);
+      transition: all 0.25s ease;
+    }
+    .menu-tab:hover { color: var(--booth); border-color: var(--border-strong); transform: translateY(-1px); }
+    .menu-tab.active {
+      background-color: var(--booth);
+      color: #fffdf8;
+      border-color: var(--booth);
+      box-shadow: 0 6px 18px rgba(185, 43, 39, 0.24);
+    }
+
+    .menu-category-block { margin-bottom: 46px; animation: menuBlockIn 0.48s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .menu-category-block:last-child { margin-bottom: 0; }
+    @keyframes menuBlockIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+    .menu-category-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding-bottom: 12px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    .menu-category-head::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 88px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--booth), var(--sea), transparent);
+    }
+    .menu-category-title { font-family: var(--serif); font-size: 31px; font-weight: 600; color: var(--text); }
+    .menu-category-count {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--sea);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .menu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .dish-card {
+      padding: 18px 20px;
+      border-radius: 14px;
+      background-color: rgba(252, 247, 238, 0.84);
+      background-image: var(--paper-grain), linear-gradient(155deg, rgba(255, 252, 246, 0.90), rgba(248, 241, 229, 0.82));
+      background-size: 180px 180px, cover;
+      border: 1px solid rgba(130, 102, 72, 0.16);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition:
+        opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0ms),
+        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0ms),
+        filter 0.58s ease var(--d, 0ms),
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+    }
+    .dish-card.is-visible {
+      transition:
+        transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+    }
+    .dish-card:hover {
+      background-color: rgba(255, 252, 246, 0.96);
+      border-color: rgba(185, 43, 39, 0.30);
+      box-shadow: 0 12px 28px rgba(46, 36, 24, 0.09);
+      transform: translateY(-3px);
+    }
+    .dish-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .dish-name { font-size: 16px; font-weight: 600; color: var(--text); line-height: 1.35; }
+    .dish-tag {
+      flex-shrink: 0;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background-color: rgba(200, 154, 91, 0.16);
+      color: #825b27;
+    }
+    .dish-tag.is-sea { background-color: rgba(42, 108, 123, 0.12); color: var(--sea); }
+    .dish-tag.is-hit { background-color: rgba(185, 43, 39, 0.10); color: var(--booth); }
+    .dish-desc { font-size: 13.5px; color: var(--text-muted); line-height: 1.55; }
+
+    /* REVIEWS SECTION: 4 large reviews (o1-o4.png) + blurred floating 5-star reviews WITH photo thumbnails */
+    .reviews-summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 18px;
+      border-radius: 16px;
+      background-color: rgba(255, 253, 248, 0.94);
+      border: 1px solid rgba(200, 154, 91, 0.42);
+      box-shadow: 0 10px 24px rgba(42, 54, 60, 0.07);
+    }
+    .reviews-score {
+      font-family: var(--serif);
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--booth);
+    }
+    .reviews-stars {
+      color: #e09e24;
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      line-height: 1;
+      margin-bottom: 3px;
+    }
+    .reviews-meta { font-size: 12.5px; color: var(--text-muted); }
+
+    .reviews-bg-wall {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+      -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.94) 6%, rgba(0, 0, 0, 0.96) 94%, transparent 100%);
+      mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.94) 6%, rgba(0, 0, 0, 0.96) 94%, transparent 100%);
+    }
+    .mini-review-wrap {
+      position: absolute;
+      width: var(--w, 236px);
+      left: var(--x, 5%);
+      top: var(--y, 10%);
+      transform: rotate(var(--rot, 0deg)) scale(var(--sc, 1));
+      will-change: transform;
+    }
+    .mini-review {
+      background: linear-gradient(155deg, rgba(255, 254, 251, 0.95) 0%, rgba(250, 244, 234, 0.92) 100%);
+      border: 1px solid rgba(200, 154, 91, 0.30);
+      border-radius: 12px;
+      padding: 11px 13px;
+      box-shadow: 0 8px 24px rgba(38, 50, 56, 0.08);
+      animation: var(--anim, reviewFloatA) var(--dur, 13s) ease-in-out var(--delay, 0s) infinite;
+      will-change: transform;
+    }
+    .mini-review-wrap.depth-1 .mini-review { filter: blur(1.35px); opacity: 0.78; }
+    .mini-review-wrap.depth-2 .mini-review { filter: blur(2.15px); opacity: 0.60; }
+    .mini-review-wrap.depth-3 .mini-review { filter: blur(3.0px); opacity: 0.44; }
+
+    .mini-review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid rgba(94, 74, 52, 0.10);
+    }
+    .mini-review-user {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--serif);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1;
+    }
+    .mini-review-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: rgba(42, 108, 123, 0.16);
+      border: 1px solid rgba(42, 108, 123, 0.30);
+      flex-shrink: 0;
+    }
+    .mini-review-stars {
+      color: #e09e24;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .mini-review-text {
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .mini-review-photos {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .mini-photo {
+      width: 44px;
+      height: 44px;
+      border-radius: 7px;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 1px solid rgba(94, 74, 52, 0.12);
+      box-shadow: 0 2px 6px rgba(34, 44, 48, 0.08);
+    }
+    .mini-photo svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    @keyframes reviewFloatA {
+      0%, 100% { transform: translate3d(0px, 0px, 0) rotate(0deg); }
+      33%      { transform: translate3d(6px, -10px, 0) rotate(0.9deg); }
+      66%      { transform: translate3d(-5px, -4px, 0) rotate(-0.8deg); }
+    }
+    @keyframes reviewFloatB {
+      0%, 100% { transform: translate3d(0px, 0px, 0) rotate(0deg); }
+      40%      { transform: translate3d(-7px, 9px, 0) rotate(-1.0deg); }
+      75%      { transform: translate3d(5px, -6px, 0) rotate(0.7deg); }
+    }
+    @keyframes reviewFloatC {
+      0%, 100% { transform: translate3d(0px, 0px, 0) rotate(0deg); }
+      50%      { transform: translate3d(5px, 11px, 0) rotate(1.1deg); }
+    }
+
+    .reviews-list {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .review-card {
+      background-color: #ffffff;
+      border: 1px solid rgba(200, 154, 91, 0.42);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 18px 46px rgba(42, 54, 60, 0.13), 0 0 0 1px rgba(255, 253, 249, 0.78);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.35s ease,
+                  border-color 0.3s ease;
+    }
+    .review-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(42, 108, 123, 0.42);
+      box-shadow: 0 24px 54px rgba(42, 54, 60, 0.17);
+    }
+    .review-card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 22px;
+      background: linear-gradient(90deg, rgba(250, 244, 232, 0.96), rgba(242, 248, 249, 0.88));
+      border-bottom: 1px solid rgba(200, 154, 91, 0.22);
+    }
+    .review-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background-color: rgba(42, 108, 123, 0.12);
+      border: 1px solid rgba(42, 108, 123, 0.28);
+      color: var(--sea);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .review-author {
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      line-height: 1.1;
+    }
+    .review-shot-wrap {
+      padding: 18px 22px 22px;
+      background-color: #ffffff;
+    }
+    .review-shot-wrap img {
+      display: block;
+      width: 100%;
+      max-width: 630px;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    /* Contacts + Yandex Maps Widget Window */
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+    .contacts-card {
+      border-radius: 20px;
+      background-color: #fbf5ea;
+      background-image: var(--paper-grain), var(--linen-weave), linear-gradient(155deg, rgba(255, 252, 246, 0.92), rgba(247, 239, 226, 0.88));
+      background-size: 180px 180px, 24px 24px, cover;
+      border: 1px solid rgba(154, 126, 92, 0.22);
+      padding: clamp(26px, 4vw, 40px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      box-shadow: 0 12px 32px rgba(42, 54, 60, 0.06);
+    }
+    .contact-group { padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .contact-group:last-of-type { border-bottom: none; padding-bottom: 0; }
+    .contact-label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--sea); margin-bottom: 7px; }
+    .contact-value { font-size: 17px; font-weight: 600; color: var(--text); }
+    .contact-phones { display: flex; flex-direction: column; gap: 6px; }
+    .contact-phones a {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+    }
+    .contact-phones a:hover { color: var(--booth); }
+    .contact-sub { font-size: 13.5px; color: var(--text-muted); margin-top: 5px; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .link-chip {
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(42, 108, 123, 0.34);
+      background-color: rgba(255, 253, 248, 0.9);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      transition: all 0.25s ease;
+    }
+    .link-chip:hover {
+      border-color: var(--sea);
+      color: #fffdf8;
+      background-color: var(--sea);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(42, 108, 123, 0.22);
+    }
+
+    /* Interactive Yandex Maps Window */
+    .map-window {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(42, 108, 123, 0.28);
+      background-color: #ece6d8;
+      min-height: 450px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 14px 36px rgba(42, 54, 60, 0.10);
+      transition: border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+    .map-window:hover {
+      border-color: var(--sea);
+      box-shadow: 0 18px 44px rgba(42, 108, 123, 0.16);
+    }
+    .map-window-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background: linear-gradient(90deg, rgba(255, 253, 248, 0.96), rgba(238, 246, 247, 0.95));
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--text);
+    }
+    .map-window-pin {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .map-window-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: var(--booth);
+    }
+    .map-window-link {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--sea);
+    }
+    .map-window-link:hover { color: var(--booth); }
+    .map-window iframe {
+      width: 100%;
+      flex: 1;
+      min-height: 410px;
+      border: 0;
+      display: block;
+    }
+
+    /* Animated 3-layer coastal waves transitioning into deep Black Sea footer */
+    .footer-wave-cap {
+      position: relative;
+      height: 74px;
+      overflow: hidden;
+      background-color: #f6eedf;
+      background-image: var(--paper-grain);
+      background-size: 180px 180px;
+    }
+    .footer-wave-track {
+      position: absolute;
+      inset: 0;
+      will-change: transform;
+    }
+    .footer-wave-track--1 { animation: waveSwellB 5.6s ease-in-out infinite alternate; }
+    .footer-wave-track--2 { animation: waveSwellA 4.4s ease-in-out infinite alternate; }
+    .footer-wave-svg {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 200%;
+      height: 100%;
+      display: block;
+    }
+    .footer-wave-1 { animation: waveDrift 15s linear infinite; opacity: 0.42; }
+    .footer-wave-2 { animation: waveDriftReverse 10.5s linear infinite; opacity: 0.65; }
+    .footer-wave-3 { animation: waveDrift 7.8s linear infinite; }
+    .footer {
+      position: relative;
+      overflow: hidden;
+      padding: 36px 0;
+      background: linear-gradient(180deg, #214e59 0%, #1a3f49 100%);
+      color: rgba(255, 253, 248, 0.84);
+    }
+    .footer::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 45% 80% at 25% 10%, rgba(122, 198, 212, 0.16), transparent 70%),
+        radial-gradient(ellipse 45% 80% at 78% 85%, rgba(216, 166, 101, 0.12), transparent 70%);
+      animation: waterCaustics 9s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    .footer > .container { position: relative; z-index: 1; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; font-size: 13px; }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+    .footer-links a:hover { color: #ffdfb0; }
+
+    /* Mobile bottom bar */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 95;
+      background: rgba(255, 253, 248, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      gap: 10px;
+      box-shadow: 0 -6px 24px rgba(42, 54, 60, 0.08);
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .mobile-bottom-bar.is-hidden { transform: translateY(100%); opacity: 0; pointer-events: none; }
+    .mobile-bottom-bar .btn { flex: 1; padding: 12px 10px; min-height: 46px; font-size: 11px; }
+
+    /* Booking modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(28, 36, 40, 0.56);
+      backdrop-filter: blur(6px);
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .modal-overlay.open { opacity: 1; visibility: visible; pointer-events: auto; }
+    .modal {
+      width: 100%;
+      max-width: 470px;
+      border-radius: 22px;
+      background-color: var(--bg-elevated);
+      border: 1px solid rgba(185, 43, 39, 0.28);
+      padding: 34px;
+      position: relative;
+      max-height: 92vh;
+      overflow-y: auto;
+      transform: translateY(20px) scale(0.96);
+      opacity: 0;
+      box-shadow: 0 28px 70px rgba(24, 34, 38, 0.28);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+    }
+    .modal-overlay.open .modal { transform: translateY(0) scale(1); opacity: 1; }
+    .modal-handle {
+      display: none;
+      width: 42px;
+      height: 4px;
+      border-radius: 99px;
+      background-color: rgba(94, 74, 52, 0.25);
+      margin: 0 auto 16px;
+    }
+    .modal-close { position: absolute; top: 14px; right: 16px; font-size: 28px; line-height: 1; color: var(--text-muted); padding: 4px 8px; }
+    .modal-close:hover { color: var(--booth); }
+    .modal-title { font-family: var(--serif); font-size: 32px; font-weight: 700; margin-bottom: 8px; padding-right: 28px; }
+    .modal-desc { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; line-height: 1.6; }
+    .booking-phone-box {
+      padding: 18px;
+      border-radius: 16px;
+      border: 1px solid rgba(185, 43, 39, 0.24);
+      background: linear-gradient(155deg, #fffdf8, #f7efe2);
+      text-align: center;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .booking-phone-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--booth); margin-bottom: 2px; }
+    .booking-phone-number { display: inline-block; font-family: var(--serif); font-size: clamp(1.7rem, 4.8vw, 2.15rem); font-weight: 700; color: var(--text); line-height: 1.2; }
+    .booking-phone-number:hover { color: var(--booth); }
+    .booking-phone-hours { margin-top: 6px; font-size: 13px; color: var(--text-muted); }
+    .booking-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .booking-actions .btn { width: 100%; padding: 13px 14px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bg-slide, .bg-shimmer, .hero-anim, .reveal, .dish-card, .menu-category-block, .booth-sun, .booth-window-glow, .wave-layer-1, .wave-layer-2, .wave-layer-3, .sea-wave-track, .footer-wave-track, .footer-wave-1, .footer-wave-2, .footer-wave-3, .wave-foam-stroke, .sea-waves-hero::before, .sea-horizon-card::before, .sea-horizon-card::after, .section#menu::before, .footer::before, .icon-wave-line, .mini-review {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+      }
+      #seaGlintCanvas { display: none !important; }
+    }
+    @media (hover: none), (pointer: coarse) {
+      .info-card:hover, .dish-card:hover, .review-card:hover, .btn-primary:hover, .btn-outline:hover { transform: none; }
+    }
+
+    @media (max-width: 1020px) {
+      .nav, .header-phone { display: none; }
+      .burger { display: flex; width: 42px; height: 42px; padding: 12px 7px; justify-content: center; align-items: center; }
+      .header-call-icon { display: inline-flex; }
+      .hero-grid, .cards-grid, .menu-grid, .contacts-grid { grid-template-columns: 1fr; }
+      .hero-meta { grid-template-columns: 1fr; gap: 14px; }
+      .booth-stage { padding-top: 8px; }
+      .mini-review-wrap.is-wide-only { display: none; }
+    }
+
+    @media (max-width: 768px) {
+      :root { --header-h: 68px; }
+      .header { padding-top: env(safe-area-inset-top, 0px); }
+      .brand-name { font-size: 22px; }
+      .menu-tabs {
+        position: sticky;
+        top: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+        z-index: 30;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        scroll-snap-type: x proximity;
+        margin: 0 -24px 28px;
+        padding: 11px 24px 12px;
+        background: rgba(254, 251, 245, 0.96);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+      .menu-tabs::-webkit-scrollbar { display: none; }
+      .menu-tab { flex: 0 0 auto; scroll-snap-align: start; }
+      .map-window, .map-window iframe { min-height: 330px; }
+    }
+
+    @media (max-width: 600px) {
+      :root { --header-h: 62px; }
+      .container { padding: 0 14px; }
+      .header-btn { display: none; }
+      .mobile-bottom-bar { display: flex; }
+      .hero { padding: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 18px) 0 88px; min-height: auto; }
+      .hero-card { padding: 24px 18px; border-radius: 20px; }
+      .hero-copy { align-items: center; text-align: center; }
+      .hero-cta { flex-direction: column; width: 100%; }
+      .hero-cta .btn { width: 100%; min-height: 48px; }
+      .booth-svg { width: 155px; }
+      .section { padding: 54px 0; }
+      .menu-tabs { margin: 0 -14px 24px; padding: 10px 14px 11px; }
+      .reviews-summary { width: 100%; padding: 12px 14px; }
+      .mini-review-wrap.is-desktop-only { display: none; }
+      .mini-review-wrap { width: 184px; }
+      .mini-photo { width: 34px; height: 34px; }
+      .mini-review-wrap.depth-1 .mini-review { filter: blur(1.9px); opacity: 0.56; }
+      .mini-review-wrap.depth-2 .mini-review { filter: blur(2.6px); opacity: 0.44; }
+      .mini-review-wrap.depth-3 .mini-review { filter: blur(3.2px); opacity: 0.34; }
+      .reviews-list { gap: 18px; }
+      .review-card { border-radius: 12px; }
+      .review-card-head { padding: 11px 14px; gap: 10px; }
+      .review-avatar { width: 30px; height: 30px; }
+      .review-author { font-size: 19px; }
+      .review-shot-wrap { padding: 8px 8px 12px; }
+      .booking-actions { grid-template-columns: 1fr; }
+      .map-window { min-height: 310px; }
+      .map-window iframe { min-height: 270px; }
+      .footer { padding: 28px 0 calc(82px + env(safe-area-inset-bottom, 0px)); }
+      .modal-overlay { align-items: flex-end; padding: 0; }
+      .modal { max-width: 100%; border-radius: 20px 20px 0 0; padding: 14px 18px calc(24px + env(safe-area-inset-bottom, 0px)); transform: translateY(36px); }
+      .modal-handle { display: block; }
+      .modal-overlay.open .modal { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- AMBIENT WARM COASTAL BACKGROUND (optional bg1.png, bg2.png, bg3.png) -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-slide is-active is-zooming" data-slide="0" style="background-image: url('bg1.png');"></div>
+    <div class="bg-slide" data-slide="1" style="background-image: url('bg2.png');"></div>
+    <div class="bg-slide" data-slide="2" style="background-image: url('bg3.png');"></div>
+    <div class="bg-shimmer"></div>
+    <div class="bg-veil"></div>
+  </div>
+  <canvas id="seaGlintCanvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Кафе Patrik">
+        <span class="brand-logo-wrap" id="brandLogoWrap">
+          <img src="logo.png" alt="Логотип Patrik" class="brand-logo" onerror="this.parentElement.classList.add('is-fallback')" />
+          <span class="brand-monogram" aria-hidden="true">P</span>
+        </span>
+        <div class="brand-text">
+          <span class="brand-name">Patrik</span>
+          <span class="brand-sub">Кафе у Чёрного моря</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#atmosphere">Атмосфера</a>
+        <a href="#menu">Меню</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79883203030" class="header-phone">+7 (988) 320-30-30</a>
+        <a href="tel:+79883203030" class="header-call-icon" aria-label="Позвонить в кафе">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </a>
+        <button type="button" class="btn btn-primary header-btn" data-open-modal>Забронировать</button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-nav">
+      <a href="#atmosphere" class="mobile-link">Атмосфера</a>
+      <a href="#menu" class="mobile-link">Меню</a>
+      <a href="#reviews" class="mobile-link">Отзывы</a>
+      <a href="#contacts" class="mobile-link">Контакты</a>
+    </nav>
+    <div class="mobile-footer">
+      <div class="mobile-phones">
+        <a href="tel:+79883203030">+7 (988) 320-30-30</a>
+        <a href="tel:+79654650132">+7 (965) 465-01-32</a>
+      </div>
+      <span class="meta-sub">Новороссийск · ул. Губернского, 2/2 · на берегу Чёрного моря</span>
+      <button type="button" class="btn btn-primary" data-open-modal>Забронировать столик</button>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO (the ONLY place with the signature Red Phone Booth) -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <span class="hero-badge hero-anim hero-anim-1">
+                <span class="hero-badge-dot"></span>
+                Новороссийск · берег Чёрного моря
+              </span>
+              <h1 class="hero-title hero-anim hero-anim-2">Patrik</h1>
+              <div class="hero-subtitle hero-anim hero-anim-2">Тёплое кафе с морским бризом</div>
+              <p class="hero-lead hero-anim hero-anim-3">
+                Уютные завтраки с видом на море, свежая европейская и черноморская кухня, авторские десерты и домашнее мороженое в самом центре Новороссийска.
+              </p>
+              <div class="hero-cta hero-anim hero-anim-4">
+                <a href="#menu" class="btn btn-primary">Смотреть меню</a>
+                <button type="button" class="btn btn-outline" data-open-modal>Забронировать столик</button>
+              </div>
+            </div>
+
+            <!-- Signature Red Telephone Booth (Hero only) -->
+            <div class="booth-stage hero-anim hero-anim-3" role="button" tabindex="0" data-open-modal aria-label="Позвонить и забронировать столик в кафе Patrik">
+              <div class="booth-sun" aria-hidden="true"></div>
+              <svg class="booth-svg" viewBox="0 0 220 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <ellipse cx="110" cy="326" rx="78" ry="10" fill="#234852" fill-opacity="0.18"/>
+                <path d="M18 318 C 52 308, 76 326, 110 318 C 144 310, 170 326, 202 316" stroke="#4E90A0" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+                <rect x="40" y="308" width="140" height="16" rx="3" fill="#2B2420"/>
+                <rect x="46" y="302" width="128" height="8" rx="2" fill="#8C1D1A"/>
+                <rect x="50" y="76" width="120" height="228" rx="4" fill="#B92B27"/>
+                <rect x="50" y="76" width="14" height="228" fill="#CF3B35" opacity="0.55"/>
+                <rect x="156" y="76" width="14" height="228" fill="#8E1D1A" opacity="0.55"/>
+                <path d="M52 78 C52 38, 168 38, 168 78 Z" fill="#B92B27"/>
+                <path d="M62 76 C66 48, 102 44, 110 44 C92 48, 78 58, 74 76 Z" fill="#D94B44" opacity="0.5"/>
+                <rect x="44" y="72" width="132" height="10" rx="3" fill="#9E211E"/>
+                <rect x="47" y="74" width="126" height="3" rx="1.5" fill="#DF5851" opacity="0.6"/>
+                <rect x="102" y="36" width="16" height="8" rx="3" fill="#9E211E"/>
+                <circle cx="110" cy="34" r="4" fill="#C89A5B"/>
+                <path d="M101 58 L104 51 L110 55 L116 51 L119 58 Z" fill="#F4D392"/>
+                <rect x="100" y="59" width="20" height="3" rx="1.5" fill="#F4D392"/>
+                <rect x="64" y="88" width="92" height="20" rx="3" fill="#FFF7E6" stroke="#8C1D1A" stroke-width="2"/>
+                <text x="110" y="102" text-anchor="middle" fill="#8C1D1A" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2">PATRIK</text>
+                <rect x="62" y="114" width="96" height="182" rx="3" fill="#961F1C"/>
+                <rect x="66" y="118" width="88" height="174" rx="2" fill="#B92B27"/>
+                <rect class="booth-window-glow" x="72" y="124" width="76" height="128" rx="2" fill="url(#boothWarmLight)"/>
+                <rect x="97" y="176" width="24" height="30" rx="3" fill="#3B2B24" opacity="0.52"/>
+                <path d="M98 172 C104 166, 114 166, 120 172" stroke="#3B2B24" stroke-width="4" stroke-linecap="round" opacity="0.58"/>
+                <g stroke="#B92B27" stroke-width="3.2">
+                  <line x1="97" y1="124" x2="97" y2="252"/>
+                  <line x1="123" y1="124" x2="123" y2="252"/>
+                  <line x1="72" y1="150" x2="148" y2="150"/>
+                  <line x1="72" y1="176" x2="148" y2="176"/>
+                  <line x1="72" y1="202" x2="148" y2="202"/>
+                  <line x1="72" y1="228" x2="148" y2="228"/>
+                </g>
+                <path d="M76 130 L108 130 L84 218 L76 218 Z" fill="#FFFFFF" opacity="0.22"/>
+                <rect x="142" y="204" width="4" height="16" rx="2" fill="#F2D18C"/>
+                <rect x="74" y="260" width="72" height="24" rx="2" fill="#9E211E" stroke="#D14640" stroke-width="1.2"/>
+                <defs>
+                  <linearGradient id="boothWarmLight" x1="110" y1="124" x2="110" y2="252" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFF5D6"/>
+                    <stop offset="55%" stop-color="#FDE0A6"/>
+                    <stop offset="100%" stop-color="#EBB976"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="booth-ring-badge">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Позвонить в «Патрик»
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-meta hero-anim hero-anim-5">
+            <div class="meta-item">
+              <span class="meta-label">Локация</span>
+              <span class="meta-value">ул. Губернского, 2/2</span>
+              <span class="meta-sub">В шаге от набережной и Чёрного моря</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Оценка гостей</span>
+              <span class="meta-value">5.0 ★ — любимое место</span>
+              <span class="meta-sub">Более 470 тёплых отзывов</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Бронирование</span>
+              <span class="meta-value"><a href="tel:+79883203030">+7 (988) 320-30-30</a></span>
+              <span class="meta-sub"><a href="tel:+79654650132">+7 (965) 465-01-32</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated layered Black Sea waves (seamless periodic swell + foam crest) -->
+      <div class="sea-waves-hero" aria-hidden="true">
+        <div class="sea-wave-track sea-wave-track--1">
+          <svg class="sea-waves-svg wave-layer-1" viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path d="M0,48 Q180,10 360,48 T720,48 T1080,48 T1440,48 L1440,120 L0,120 Z" fill="#5F9FAD"/>
+            <path class="wave-foam-stroke" d="M0,48 Q180,10 360,48 T720,48 T1080,48 T1440,48" />
+          </svg>
+        </div>
+        <div class="sea-wave-track sea-wave-track--2">
+          <svg class="sea-waves-svg wave-layer-2" viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path d="M0,64 Q180,98 360,64 T720,64 T1080,64 T1440,64 L1440,120 L0,120 Z" fill="#2A6C7B"/>
+            <path class="wave-foam-stroke" d="M0,64 Q180,98 360,64 T720,64 T1080,64 T1440,64" />
+          </svg>
+        </div>
+        <div class="sea-wave-track sea-wave-track--3">
+          <svg class="sea-waves-svg wave-layer-3" viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path d="M0,86 Q180,60 360,86 T720,86 T1080,86 T1440,86 L1440,120 L0,120 Z" fill="#f6eedf"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATMOSPHERE & SEA -->
+    <section class="section" id="atmosphere">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">О кафе</span>
+            <h2 class="section-title">Уют южного берега</h2>
+          </div>
+          <p class="section-note">
+            Светлый интерьер, шум Чёрного моря неподалёку и спокойная атмосфера, в которой одинаково приятно начинать утро с кофе и встречать закат за ужином.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card reveal reveal-delay-1">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path class="icon-wave-line" d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>
+                <path class="icon-wave-line icon-wave-line--2" d="M2 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>
+                <circle cx="12" cy="6" r="2.5"/>
+              </svg>
+            </div>
+            <h3 class="info-card-title">Прямо у Чёрного моря</h3>
+            <p class="info-card-text">
+              Мы находимся на самой кромке приморского центра Новороссийска — идеальная остановка во время прогулки по набережной, после пляжа или для неспешного вечера с морским воздухом.
+            </p>
+          </article>
+
+          <article class="info-card reveal reveal-delay-2">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                <line x1="6" y1="1" x2="6" y2="4"/>
+                <line x1="10" y1="1" x2="10" y2="4"/>
+                <line x1="14" y1="1" x2="14" y2="4"/>
+              </svg>
+            </div>
+            <h3 class="info-card-title">Десерты и домашнее мороженое</h3>
+            <p class="info-card-text">
+              Отдельная гордость «Патрика» — нежные десерты, свежая выпечка, ароматный кофе и собственное домашнее мороженое, за которым гости возвращаются всей семьёй.
+            </p>
+          </article>
+
+          <article class="info-card is-warm-accent reveal reveal-delay-3">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2"/>
+                <path d="M12 20v2"/>
+                <path d="m4.93 4.93 1.41 1.41"/>
+                <path d="m17.66 17.66 1.41 1.41"/>
+                <path d="M2 12h2"/>
+                <path d="M20 12h2"/>
+                <path d="m6.34 17.66-1.41 1.41"/>
+                <path d="m19.07 4.93-1.41 1.41"/>
+              </svg>
+            </div>
+            <h3 class="info-card-title">Тёплый приём и закатные вечера</h3>
+            <p class="info-card-text">
+              Внимательный сервис без суеты, светлый уютный зал и бережное отношение к каждому гостю — место для неспешных встреч, семейных обедов и романтических свиданий у бухты.
+            </p>
+          </article>
+        </div>
+
+        <div class="sea-horizon-card reveal">
+          <div>
+            <h3 class="sea-horizon-title">Морской бриз, тёплый свет и честная кухня</h3>
+            <p class="sea-horizon-text">
+              В «Патрике» легко провести и тихое утро с чашкой капучино, и длинный семейный обед, и романтический ужин после прогулки вдоль бухты.
+            </p>
+          </div>
+          <div class="sea-pill-list">
+            <span class="sea-pill">Берег Чёрного моря</span>
+            <span class="sea-pill">Домашнее мороженое</span>
+            <span class="sea-pill">Авторские десерты</span>
+            <span class="sea-pill">Завтраки и ужины</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU (no prices) -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Кухня, десерты и бар</span>
+            <h2 class="section-title">Наше меню</h2>
+          </div>
+          <p class="section-note">
+            Лёгкие завтраки, блюда из черноморских продуктов, классика европейской кухни, домашнее мороженое и освежающие напитки.
+          </p>
+        </div>
+
+        <div class="menu-tabs reveal" id="menuTabs" role="tablist" aria-label="Разделы меню"></div>
+        <div id="menuContainer"></div>
+      </div>
+    </section>
+
+    <!-- REVIEWS (o1.png, o2.png, o3.png, o4.png + blurred floating 5-star reviews WITH photo thumbnails) -->
+    <section class="section" id="reviews">
+      <div class="reviews-bg-wall" id="reviewsBgWall" aria-hidden="true"></div>
+      <div class="container reviews-foreground">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Живые впечатления</span>
+            <h2 class="section-title">Отзывы наших гостей</h2>
+          </div>
+          <div class="reviews-summary">
+            <span class="reviews-score" data-count="5.0" data-decimals="1">5.0</span>
+            <div>
+              <div class="reviews-stars" aria-label="Рейтинг 5 из 5">★★★★★</div>
+              <div class="reviews-meta">Более 470 отзывов гостей</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-list">
+          <article class="review-card reveal reveal-scale reveal-delay-1">
+            <div class="review-card-head">
+              <span class="review-avatar" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="review-author">Гость</span>
+            </div>
+            <div class="review-shot-wrap">
+              <img src="o1.png" alt="Отзыв гостя о кафе Patrik" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-scale reveal-delay-2">
+            <div class="review-card-head">
+              <span class="review-avatar" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="review-author">Гость</span>
+            </div>
+            <div class="review-shot-wrap">
+              <img src="o2.png" alt="Отзыв гостя о кафе Patrik" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-scale reveal-delay-3">
+            <div class="review-card-head">
+              <span class="review-avatar" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="review-author">Гость</span>
+            </div>
+            <div class="review-shot-wrap">
+              <img src="o3.png" alt="Отзыв гостя о кафе Patrik" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-scale reveal-delay-4">
+            <div class="review-card-head">
+              <span class="review-avatar" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="review-author">Гость</span>
+            </div>
+            <div class="review-shot-wrap">
+              <img src="o4.png" alt="Отзыв гостя о кафе Patrik" loading="lazy" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS + YANDEX MAPS WIDGET WINDOW -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Как нас найти</span>
+            <h2 class="section-title">Ждём вас на берегу моря</h2>
+          </div>
+          <p class="section-note">
+            Рекомендуем бронировать столики заранее на выходные и тёплые закатные вечера.
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-card reveal reveal-left reveal-delay-1">
+            <div class="contact-group">
+              <div class="contact-label">Адрес</div>
+              <div class="contact-value">г. Новороссийск, ул. Губернского, 2/2</div>
+              <div class="contact-sub">Центр города · набережная Чёрного моря</div>
+            </div>
+
+            <div class="contact-group">
+              <div class="contact-label">Телефоны и бронирование</div>
+              <div class="contact-phones">
+                <a href="tel:+79883203030">+7 (988) 320-30-30</a>
+                <a href="tel:+79654650132">+7 (965) 465-01-32</a>
+              </div>
+              <div class="contact-sub">Бронирование столиков и уточнение наличия блюд — по звонку</div>
+            </div>
+
+            <div class="contact-group">
+              <div class="contact-label">Режим работы</div>
+              <div class="contact-value">Ежедневно: 09:00 – 23:00</div>
+              <div class="contact-sub">Будем рады видеть вас с утра и до позднего вечера</div>
+            </div>
+
+            <div class="contact-group">
+              <div class="contact-label">Маршрут</div>
+              <div class="contact-links">
+                <a class="link-chip" href="https://yandex.ru/maps/?text=%D0%9A%D0%B0%D1%84%D0%B5%20Patrik%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%20%D1%83%D0%BB.%20%D0%93%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%202%2F2" target="_blank" rel="noopener noreferrer">Открыть на Яндекс Картах</a>
+                <button type="button" class="link-chip" data-open-modal>Забронировать</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-window reveal reveal-right reveal-delay-2">
+            <div class="map-window-bar">
+              <span class="map-window-pin">
+                <span class="map-window-dot"></span>
+                Кафе «Patrik» · ул. Губернского, 2/2
+              </span>
+              <a class="map-window-link" href="https://yandex.ru/maps/?text=%D0%9A%D0%B0%D1%84%D0%B5%20Patrik%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%20%D1%83%D0%BB.%20%D0%93%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%202%2F2" target="_blank" rel="noopener noreferrer">Маршрут →</a>
+            </div>
+            <iframe
+              title="Кафе Patrik на Яндекс Картах"
+              src="https://yandex.ru/map-widget/v1/?mode=search&text=%D0%9A%D0%B0%D1%84%D0%B5%20Patrik%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%20%D1%83%D0%BB.%20%D0%93%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%202%2F2&z=16"
+              allowfullscreen="true"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ANIMATED COASTAL WAVE TRANSITION TO FOOTER -->
+  <div class="footer-wave-cap" aria-hidden="true">
+    <div class="footer-wave-track footer-wave-track--1">
+      <svg class="footer-wave-svg footer-wave-1" viewBox="0 0 1440 74" preserveAspectRatio="none">
+        <path d="M0,28 Q180,6 360,28 T720,28 T1080,28 T1440,28 L1440,74 L0,74 Z" fill="#68A4B2"/>
+      </svg>
+    </div>
+    <div class="footer-wave-track footer-wave-track--2">
+      <svg class="footer-wave-svg footer-wave-2" viewBox="0 0 1440 74" preserveAspectRatio="none">
+        <path d="M0,38 Q180,60 360,38 T720,38 T1080,38 T1440,38 L1440,74 L0,74 Z" fill="#2E7484"/>
+        <path class="wave-foam-stroke" d="M0,38 Q180,60 360,38 T720,38 T1080,38 T1440,38" />
+      </svg>
+    </div>
+    <svg class="footer-wave-svg footer-wave-3" viewBox="0 0 1440 74" preserveAspectRatio="none">
+      <path d="M0,46 Q180,28 360,46 T720,46 T1080,46 T1440,46 L1440,74 L0,74 Z" fill="#214e59"/>
+    </svg>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Кафе «Patrik», Новороссийск · ул. Губернского, 2/2.</div>
+      <div class="footer-links">
+        <a href="#atmosphere">Атмосфера</a>
+        <a href="#menu">Меню</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE QUICK ACTION BAR -->
+  <div class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Быстрые действия">
+    <a href="tel:+79883203030" class="btn btn-outline">Позвонить</a>
+    <button type="button" class="btn btn-primary" data-open-modal>Забронировать</button>
+  </div>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <span class="modal-handle" aria-hidden="true"></span>
+      <button type="button" class="modal-close" id="closeModal" aria-label="Закрыть">×</button>
+      <h3 class="modal-title" id="modalTitle">Бронирование столика</h3>
+      <p class="modal-desc">Позвоните в кафе «Patrik» по любому удобному номеру, чтобы выбрать уютный столик к завтраку, обеду или закату у моря.</p>
+      <div class="booking-phone-box">
+        <span class="booking-phone-label">Телефоны кафе</span>
+        <a href="tel:+79883203030" class="booking-phone-number">+7 (988) 320-30-30</a>
+        <a href="tel:+79654650132" class="booking-phone-number">+7 (965) 465-01-32</a>
+        <div class="booking-phone-hours">Ежедневно: 09:00 – 23:00 · ул. Губернского, 2/2</div>
+      </div>
+      <div class="booking-actions">
+        <a href="tel:+79883203030" class="btn btn-primary">Позвонить</a>
+        <button type="button" class="btn btn-outline" id="copyPhoneBtn">Скопировать номера</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Меню кафе «Patrik» (без ценников)
+    const MENU_DATA = [
+      {
+        id: 'breakfast',
+        title: 'Завтраки у моря',
+        items: [
+          { name: 'Сырники из фермерского творога', desc: 'Подаются с нежной сметаной, ягодным соусом и мятой', tag: 'Хит', tagClass: 'is-hit' },
+          { name: 'Бриошь со скрэмблом и слабосолёным лососем', desc: 'Воздушная сливочная булочка, спелый авокадо и микрозелень', tag: 'Завтрак', tagClass: '' },
+          { name: 'Тёплая шакшука на сковороде', desc: 'Томлёные южные томаты, сладкий перец, пряные травы и хрустящий хлеб', tag: 'Горячее', tagClass: '' },
+          { name: 'Яйца Бенедикт с соусом голландез', desc: 'На румяном тосте с зелёным салатом и томатами черри', tag: 'Классика', tagClass: '' },
+          { name: 'Овсяная каша с карамелизованной грушей', desc: 'С орехами пекан, мёдом и щепоткой корицы', tag: 'Лёгкое', tagClass: '' },
+          { name: 'Драники с лососем и крем-сыром', desc: 'Хрустящие картофельные драники со сливочным сыром и зеленью', tag: 'Хит', tagClass: 'is-hit' }
+        ]
+      },
+      {
+        id: 'salads-starters',
+        title: 'Закуски и салаты',
+        items: [
+          { name: 'Салат с черноморскими морепродуктами', desc: 'Микс свежей зелени, мидии, креветки, черри и лёгкая цитрусовая заправка', tag: 'У моря', tagClass: 'is-sea' },
+          { name: 'Тёплый салат с хрустящими баклажанами', desc: 'Сладкие южные томаты, сливочный сыр, кинза и кисло-сладкий соус', tag: 'Хит', tagClass: 'is-hit' },
+          { name: 'Цезарь с тигровыми креветками или курицей', desc: 'Хрустящий романо, фирменный соус, гренки и выдержанный пармезан', tag: 'Классика', tagClass: '' },
+          { name: 'Сет брускетт на ремесленном хлебе', desc: 'С лососем и авокадо, с томатами и страчателлой, с печёным перцем', tag: 'К вину', tagClass: '' },
+          { name: 'Салат с бурратой и спелыми томатами', desc: 'Соус песто из свежего базилика, оливковое масло и бальзамический крем', tag: 'Свежее', tagClass: '' },
+          { name: 'Сырное плато с мёдом и орехами', desc: 'Ассорти благородных сыров, виноград, грецкий орех и цветочный мёд', tag: 'На компанию', tagClass: '' }
+        ]
+      },
+      {
+        id: 'main-sea',
+        title: 'Море и горячие блюда',
+        items: [
+          { name: 'Черноморские мидии в сливочно-винном соусе', desc: 'Подаются в котелке с ароматным чесночным багетом и свежей зеленью', tag: 'Чёрное море', tagClass: 'is-sea' },
+          { name: 'Хрустящая черноморская барабулька', desc: 'Золотистая рыбка с долькой лимона и домашним соусом тартар', tag: 'Чёрное море', tagClass: 'is-sea' },
+          { name: 'Паста с морепродуктами и черри', desc: 'Креветки, кальмар, мидии и соус из белого вина с базиликом', tag: 'У моря', tagClass: 'is-sea' },
+          { name: 'Стейк из лосося с печёными овощами', desc: 'Нежное филе на гриле со сливочно-лимонным соусом', tag: 'Горячее', tagClass: '' },
+          { name: 'Томлёные говяжьи щёчки с пюре', desc: 'Мягкое мясо в винном демигласе с воздушным картофельным пюре', tag: 'Хит', tagClass: 'is-hit' },
+          { name: 'Крем-суп из печёной тыквы с креветками', desc: 'Бархатный суп с тыквенными семечками, сливками и обжаренными креветками', tag: 'Суп', tagClass: '' }
+        ]
+      },
+      {
+        id: 'desserts-icecream',
+        title: 'Десерты и домашнее мороженое',
+        items: [
+          { name: 'Домашнее мороженое «Patrik»', desc: 'Сливочный пломбир, фисташка, солёная карамель и бельгийский шоколад собственного приготовления', tag: 'Фирменное', tagClass: 'is-hit' },
+          { name: 'Ягодные и фруктовые сорбеты', desc: 'Освежающие манго-маракуйя, малина и лимон-мята — идеально после пляжа', tag: 'Освежающее', tagClass: 'is-sea' },
+          { name: 'Баскский чизкейк с ягодным соусом', desc: 'Карамельная корочка, нежнейшая сливочная серединка и свежие ягоды', tag: 'Хит', tagClass: 'is-hit' },
+          { name: 'Меренговый рулет с фисташкой и малиной', desc: 'Воздушная хрустящая меренга, крем-чиз и свежая ягода', tag: 'Десерт', tagClass: '' },
+          { name: 'Тёплый яблочный штрудель', desc: 'С шариком нашего домашнего ванильного пломбира и корицей', tag: 'К чаю', tagClass: '' },
+          { name: 'Классический тирамису', desc: 'Савоярди с пропиткой эспрессо и воздушный крем маскарпоне', tag: 'Классика', tagClass: '' }
+        ]
+      },
+      {
+        id: 'drinks',
+        title: 'Кофе, лимонады и чай',
+        items: [
+          { name: 'Фирменный раф «Морской бриз»', desc: 'Нежный сливочный кофе с лёгкой ноткой морской соли и карамели', tag: 'Фирменное', tagClass: 'is-sea' },
+          { name: 'Классический кофе свежей обжарки', desc: 'Эспрессо, американо, капучино, флэт уайт, латте и айс-кофе', tag: 'Кофе', tagClass: '' },
+          { name: 'Домашние лимонады', desc: 'Цитрусовый, клубника-базилик, маракуйя и огурец-мята', tag: 'Освежающее', tagClass: 'is-sea' },
+          { name: 'Авторские согревающие чаи', desc: 'Облепиха-апельсин, малина с чабрецом, крымские травы и мёд', tag: 'Чайник', tagClass: '' },
+          { name: 'Молочные коктейли на нашем пломбире', desc: 'Ванильный, шоколадный и клубничный — готовятся на домашнем мороженом', tag: 'Для всех', tagClass: 'is-hit' },
+          { name: 'Свежевыжатые соки', desc: 'Апельсин, грейпфрут или солнечный микс', tag: 'Витамины', tagClass: '' }
+        ]
+      }
+    ];
+
+    // Render Menu
+    const tabsEl = document.getElementById('menuTabs');
+    const containerEl = document.getElementById('menuContainer');
+    let activeCategory = 'all';
+
+    function renderMenu(scrollActiveTab = false) {
+      tabsEl.innerHTML = '';
+
+      function selectCategory(catId) {
+        activeCategory = catId;
+        renderMenu(true);
+        if (window.innerWidth <= 768) {
+          const menuSection = document.getElementById('menu');
+          if (menuSection) {
+            const headerEl = document.querySelector('.header');
+            const offset = headerEl ? headerEl.offsetHeight : 66;
+            const top = menuSection.getBoundingClientRect().top + window.scrollY - offset;
+            if (window.scrollY > top + 80) window.scrollTo({ top, behavior: 'smooth' });
+          }
+        }
+      }
+
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.className = 'menu-tab' + (activeCategory === 'all' ? ' active' : '');
+      allBtn.textContent = 'Все разделы';
+      allBtn.onclick = () => selectCategory('all');
+      tabsEl.appendChild(allBtn);
+
+      MENU_DATA.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'menu-tab' + (activeCategory === cat.id ? ' active' : '');
+        btn.textContent = cat.title;
+        btn.onclick = () => selectCategory(cat.id);
+        tabsEl.appendChild(btn);
+      });
+
+      if (scrollActiveTab && window.innerWidth <= 768) {
+        const activeBtn = tabsEl.querySelector('.menu-tab.active');
+        if (activeBtn && activeBtn.scrollIntoView) {
+          activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+      }
+
+      const list = activeCategory === 'all' ? MENU_DATA : MENU_DATA.filter(c => c.id === activeCategory);
+      containerEl.innerHTML = list.map(cat => `
+        <div class="menu-category-block">
+          <div class="menu-category-head reveal">
+            <h3 class="menu-category-title">${cat.title}</h3>
+            <span class="menu-category-count">${cat.items.length} позиций</span>
+          </div>
+          <div class="menu-grid">
+            ${cat.items.map((item, idx) => `
+              <article class="dish-card reveal" style="--d: ${Math.min((idx % 2) * 90 + Math.floor(idx / 2) * 55, 280)}ms;">
+                <div class="dish-top">
+                  <h4 class="dish-name">${item.name}</h4>
+                  ${item.tag ? `<span class="dish-tag ${item.tagClass || ''}">${item.tag}</span>` : ''}
+                </div>
+                <p class="dish-desc">${item.desc}</p>
+              </article>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      if (window.observeReveals) {
+        window.observeReveals(containerEl.querySelectorAll('.reveal'));
+      }
+    }
+    renderMenu();
+
+    // Floating blurred 5-star reviews WITH photo thumbnails behind the 4 main reviews
+    (function initReviewsBgWall() {
+      const wall = document.getElementById('reviewsBgWall');
+      if (!wall) return;
+
+      // Painterly lightweight SVG photo thumbnails (coffee, dessert, sea, seafood, ice cream, interior, salad, sunset)
+      const PHOTO_SCENES = {
+        coffee: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="60" fill="#DFC3A0"/><rect y="36" width="60" height="24" fill="#B58A5E"/><ellipse cx="30" cy="40" rx="18" ry="6" fill="#F8F1E5"/><circle cx="30" cy="30" r="14" fill="#FFFDF8"/><circle cx="30" cy="30" r="11" fill="#8C5832"/><path d="M24 30 Q30 23 36 30 Q30 37 24 30Z" fill="#F5E4CA" opacity="0.85"/><circle cx="46" cy="18" r="7" fill="#E8A95B" opacity="0.65"/></svg>`,
+        dessert: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="60" fill="#F0DFCA"/><ellipse cx="30" cy="40" rx="22" ry="10" fill="#FFFFFF"/><path d="M16 38 L44 38 L40 22 L20 22 Z" fill="#F7E5C0"/><path d="M19 23 L41 23 L39 18 L21 18 Z" fill="#C46E36"/><circle cx="26" cy="16" r="4" fill="#B92B27"/><circle cx="33" cy="17" r="3.5" fill="#9E2228"/><circle cx="30" cy="13" r="3" fill="#D4413B"/><ellipse cx="38" cy="16" rx="4" ry="2" fill="#4E8550"/></svg>`,
+        sea: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="60" fill="#F5CFA0"/><circle cx="42" cy="16" r="9" fill="#FFF2C6"/><rect y="28" width="60" height="32" fill="#3B8294"/><path d="M0 36 Q15 31 30 36 T60 36 V60 H0 Z" fill="#2A6C7B"/><path d="M14 34 H46" stroke="#FFE9B5" stroke-width="2" stroke-linecap="round" opacity="0.7"/><path d="M20 42 H40" stroke="#FFF2D0" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/></svg>`,
+        seafood: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="60" fill="#C7B198"/><circle cx="30" cy="31" r="21" fill="#2E3538"/><circle cx="30" cy="31" r="17" fill="#F2D7A4"/><ellipse cx="23" cy="28" rx="6" ry="4" transform="rotate(-20 23 28)" fill="#2B3238"/><ellipse cx="37" cy="27" rx="6" ry="4" transform="rotate(25 37 27)" fill="#353E45"/><ellipse cx="30" cy="36" rx="6" ry="4" fill="#242B30"/><circle cx="30" cy="24" r="4" fill="#E36D40"/><circle cx="24" cy="36" r="3" fill="#5A9652"/><circle cx="38" cy="35" r="3" fill="#F0C946"/></svg>`,
+        icecream: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="60" fill="#DCE9EB"/><path d="M20 34 L40 34 L34 52 L26 52 Z" fill="#E6C391"/><circle cx="24" cy="27" r="9" fill="#FFF7E0"/><circle cx="36" cy="28" r="9" fill="#E89AA4"/><circle cx="30" cy="18" r="9" fill="#B5D19C"/><circle cx="30" cy="11" r="2.8" fill="#B92B27"/></svg>`,
+        interior: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="60" fill="#E9D8C0"/><rect x="8" y="8" width="22" height="28" rx="2" fill="#89BCC7"/><rect x="8" y="24" width="22" height="12" fill="#3C7E8E"/><rect x="34" y="10" width="18" height="24" rx="2" fill="#D4B894"/><circle cx="43" cy="18" r="5" fill="#FFF0C2"/><rect y="40" width="60" height="20" fill="#9A724E"/><ellipse cx="32" cy="44" rx="14" ry="5" fill="#FFFBF2"/></svg>`,
+        salad: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="60" fill="#D8C4AA"/><circle cx="30" cy="30" r="21" fill="#FFFDF8"/><circle cx="24" cy="27" r="8" fill="#5D9952"/><circle cx="35" cy="28" r="8" fill="#4A8542"/><circle cx="30" cy="35" r="7" fill="#6AA85A"/><circle cx="25" cy="24" r="3.5" fill="#D13B32"/><circle cx="37" cy="32" r="3.5" fill="#D13B32"/><circle cx="31" cy="29" r="4.5" fill="#FFF8EC"/></svg>`,
+        breakfast: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="60" fill="#EBDAC2"/><circle cx="30" cy="32" r="20" fill="#FFFFFF"/><circle cx="23" cy="30" r="7.5" fill="#E0A153"/><circle cx="37" cy="31" r="7.5" fill="#D99645"/><circle cx="30" cy="38" r="7.5" fill="#E6AD60"/><circle cx="30" cy="26" r="5" fill="#FFFDF7"/><circle cx="29" cy="24" r="2.2" fill="#B92B27"/><circle cx="33" cy="26" r="2" fill="#C93832"/></svg>`,
+        lemonade: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="60" fill="#F2E4CE"/><rect x="18" y="14" width="24" height="36" rx="4" fill="#F7C75C"/><rect x="18" y="14" width="24" height="10" rx="3" fill="#FFF6DC" opacity="0.7"/><circle cx="28" cy="32" r="6" fill="#E87246" opacity="0.85"/><circle cx="35" cy="26" r="4" fill="#579652"/><line x1="34" y1="6" x2="29" y2="38" stroke="#B92B27" stroke-width="2.5" stroke-linecap="round"/></svg>`
+      };
+
+      const MINI_REVIEWS = [
+        // Left wing
+        { x: '1%',   y: '2%',  w: 232, rot: -2.3, sc: 0.96, depth: 1, anim: 'reviewFloatA', dur: 12.6, delay: -1.4, cls: '', photos: ['coffee', 'dessert', 'sea'], text: 'Невероятно уютное кафе прямо у моря! Очень вкусный кофе, нежные сырники и тёплое обслуживание.' },
+        { x: '13%',  y: '9%',  w: 212, rot: 2.0,  sc: 0.88, depth: 3, anim: 'reviewFloatB', dur: 16.2, delay: -5.8, cls: 'is-wide-only', photos: ['icecream', 'sea'], text: 'Домашнее мороженое здесь просто восторг! Заходим после каждой прогулки по набережной.' },
+        { x: '-1%',  y: '18%', w: 238, rot: 1.5,  sc: 0.92, depth: 2, anim: 'reviewFloatC', dur: 14.4, delay: -3.2, cls: 'is-desktop-only', photos: ['seafood', 'lemonade', 'interior'], text: 'Черноморские мидии и лимонады на высоте. Очень красивая подача и приятная светлая атмосфера.' },
+        { x: '10%',  y: '27%', w: 224, rot: -1.8, sc: 0.97, depth: 1, anim: 'reviewFloatB', dur: 12.0, delay: -7.1, cls: 'is-wide-only', photos: ['breakfast', 'coffee'], text: 'Лучшие завтраки в Новороссийске! Бриошь с лососем и раф «Морской бриз» — любовь с первого раза.' },
+        { x: '1.5%', y: '36%', w: 234, rot: -2.5, sc: 0.94, depth: 2, anim: 'reviewFloatA', dur: 15.1, delay: -2.4, cls: '', photos: ['salad', 'seafood', 'sea'], text: 'Тёплый салат с баклажанами и паста с морепродуктами восхитительны. Обязательно вернёмся!' },
+        { x: '12.5%',y: '45%', w: 214, rot: 2.4,  sc: 0.86, depth: 3, anim: 'reviewFloatC', dur: 17.0, delay: -9.5, cls: 'is-wide-only', photos: ['dessert', 'coffee'], text: 'Баскский чизкейк тает во рту. Персонал приветливый, всё принесли быстро и с улыбкой.' },
+        { x: '0.5%', y: '54%', w: 230, rot: 1.4,  sc: 0.97, depth: 1, anim: 'reviewFloatB', dur: 13.3, delay: -4.2, cls: 'is-desktop-only', photos: ['interior', 'lemonade', 'dessert'], text: 'Обожаем это место за уют, чистоту и вид в сторону моря. Идеально для тёплого семейного вечера.' },
+        { x: '11%',  y: '63%', w: 220, rot: -2.0, sc: 0.90, depth: 2, anim: 'reviewFloatA', dur: 14.7, delay: -6.3, cls: 'is-wide-only', photos: ['icecream', 'breakfast'], text: 'Дети в восторге от сорбетов и молочных коктейлей на пломбире! Очень душевное кафе.' },
+        { x: '2%',   y: '72%', w: 228, rot: -1.5, sc: 0.95, depth: 1, anim: 'reviewFloatC', dur: 12.4, delay: -8.2, cls: '', photos: ['seafood', 'sea', 'coffee'], text: 'Хрустящая барабулька просто сказка! Свежайшие продукты и очень приятные впечатления.' },
+        { x: '13%',  y: '81%', w: 212, rot: 2.2,  sc: 0.87, depth: 3, anim: 'reviewFloatB', dur: 16.5, delay: -1.9, cls: 'is-wide-only', photos: ['dessert', 'lemonade'], text: 'Меренговый рулет с фисташкой — лучший десерт в городе. Спасибо за уют и заботу!' },
+        { x: '1%',   y: '89%', w: 232, rot: 1.8,  sc: 0.93, depth: 2, anim: 'reviewFloatA', dur: 13.8, delay: -5.1, cls: '', photos: ['coffee', 'interior', 'sea'], text: '5 из 5 без сомнений! Светло, вкусно, рядом море — любимое кафе в центре Новороссийска.' },
+
+        // Right wing
+        { x: '77.5%',y: '3%',  w: 230, rot: 2.2,  sc: 0.95, depth: 1, anim: 'reviewFloatB', dur: 13.1, delay: -2.5, cls: '', photos: ['sea', 'coffee', 'breakfast'], text: 'Прекрасное утро у моря! Зашли на капучино и сырники — остались в полном восторге.' },
+        { x: '66.5%',y: '11%', w: 210, rot: -2.1, sc: 0.87, depth: 3, anim: 'reviewFloatA', dur: 16.4, delay: -6.9, cls: 'is-wide-only', photos: ['dessert', 'icecream'], text: 'Домашнее мороженое и штрудель невероятные. Очень красивая атмосфера и вежливые официанты.' },
+        { x: '80.5%',y: '20%', w: 234, rot: -1.6, sc: 0.92, depth: 2, anim: 'reviewFloatC', dur: 14.5, delay: -4.1, cls: 'is-desktop-only', photos: ['seafood', 'salad', 'lemonade'], text: 'Мидии в сливочно-винном соусе и салат с бурратой — просто 10 из 10! Вернёмся снова.' },
+        { x: '70.5%',y: '29%', w: 224, rot: 1.9,  sc: 0.97, depth: 1, anim: 'reviewFloatA', dur: 12.2, delay: -8.4, cls: 'is-wide-only', photos: ['interior', 'coffee'], text: 'Светлый, тёплый интерьер и потрясающая кухня. Настоящая жемчужина у берега Чёрного моря!' },
+        { x: '79.5%',y: '38%', w: 230, rot: 2.5,  sc: 0.94, depth: 2, anim: 'reviewFloatB', dur: 15.2, delay: -1.6, cls: '', photos: ['breakfast', 'lemonade', 'sea'], text: 'Очень вкусные драники с лососем и освежающие лимонады. Отличное место после прогулки.' },
+        { x: '67.5%',y: '47%', w: 214, rot: -2.3, sc: 0.86, depth: 3, anim: 'reviewFloatC', dur: 17.1, delay: -10.2, cls: 'is-wide-only', photos: ['salad', 'seafood'], text: 'Стейк из лосося нежнейший, овощи идеально приготовлены. Обслуживание на высшем уровне.' },
+        { x: '78.5%',y: '56%', w: 234, rot: -1.4, sc: 0.96, depth: 1, anim: 'reviewFloatA', dur: 12.8, delay: -3.6, cls: 'is-desktop-only', photos: ['icecream', 'dessert', 'coffee'], text: 'Зашли попробовать фирменное мороженое и чизкейк — теперь это наша главная традиция у моря.' },
+        { x: '69.5%',y: '65%', w: 220, rot: 2.0,  sc: 0.90, depth: 2, anim: 'reviewFloatB', dur: 14.3, delay: -7.5, cls: 'is-wide-only', photos: ['sea', 'interior'], text: 'Закатный ужин прошёл волшебно! Вкусно абсолютно всё, от закусок до авторского чая.' },
+        { x: '80%',  y: '74%', w: 228, rot: 1.5,  sc: 0.95, depth: 1, anim: 'reviewFloatC', dur: 12.5, delay: -5.8, cls: '', photos: ['seafood', 'coffee', 'dessert'], text: 'Крем-суп с креветками и тирамису бесподобны! Всегда чисто, уютно и вкусно.' },
+        { x: '68%',  y: '83%', w: 210, rot: -2.2, sc: 0.88, depth: 3, anim: 'reviewFloatA', dur: 16.0, delay: -2.2, cls: 'is-wide-only', photos: ['lemonade', 'salad'], text: 'Очень внимательный персонал, душевная музыка и лучшая атмосфера на побережье.' },
+        { x: '78%',  y: '91%', w: 230, rot: -1.8, sc: 0.93, depth: 2, anim: 'reviewFloatB', dur: 14.1, delay: -6.5, cls: '', photos: ['breakfast', 'sea', 'icecream'], text: 'Рекомендую всем гостям Новороссийска! Вкуснейшие блюда, десерты и морской воздух рядом.' },
+
+        // Center peek-behind layer
+        { x: '35%',  y: '1.5%',w: 220, rot: -1.4, sc: 0.88, depth: 3, anim: 'reviewFloatC', dur: 15.8, delay: -3.3, cls: '', photos: ['coffee', 'sea'], text: 'Отличный кофе, вкуснейшие десерты и потрясающее расположение у самого моря!' },
+        { x: '53%',  y: '24%', w: 218, rot: 1.7,  sc: 0.86, depth: 3, anim: 'reviewFloatA', dur: 16.5, delay: -7.7, cls: '', photos: ['seafood', 'salad'], text: 'Щедрые порции, свежие морепродукты и очень тёплое отношение к гостям.' },
+        { x: '25%',  y: '50%', w: 216, rot: -1.9, sc: 0.87, depth: 3, anim: 'reviewFloatB', dur: 15.1, delay: -4.8, cls: '', photos: ['icecream', 'dessert'], text: 'Домашнее мороженое и меренговый рулет — выше всех похвал. Ставим твёрдую пятёрку!' },
+        { x: '48%',  y: '77%', w: 220, rot: 1.4,  sc: 0.88, depth: 3, anim: 'reviewFloatC', dur: 15.9, delay: -6.0, cls: '', photos: ['interior', 'lemonade'], text: 'Уютное светлое кафе, куда хочется возвращаться в любое время года.' },
+        { x: '38%',  y: '94%', w: 224, rot: 1.1,  sc: 0.90, depth: 2, anim: 'reviewFloatA', dur: 14.4, delay: -2.0, cls: '', photos: ['breakfast', 'coffee', 'sea'], text: 'Настоящее удовольствие — завтрак у Чёрного моря в «Патрике»!' }
+      ];
+
+      wall.innerHTML = MINI_REVIEWS.map(r => `
+        <div class="mini-review-wrap depth-${r.depth} ${r.cls}" style="--x:${r.x};--y:${r.y};--w:${r.w}px;--rot:${r.rot}deg;--sc:${r.sc};">
+          <div class="mini-review" style="--anim:${r.anim};--dur:${r.dur}s;--delay:${r.delay}s;">
+            <div class="mini-review-top">
+              <span class="mini-review-user"><span class="mini-review-dot"></span>Гость</span>
+              <span class="mini-review-stars">★★★★★</span>
+            </div>
+            <p class="mini-review-text">${r.text}</p>
+            <div class="mini-review-photos">
+              ${r.photos.map(key => `<span class="mini-photo">${PHOTO_SCENES[key] || PHOTO_SCENES.coffee}</span>`).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    })();
+
+    // Crossfading background slides (bg1.png, bg2.png, bg3.png)
+    (function initAmbientSlideshow() {
+      const slides = Array.from(document.querySelectorAll('.bg-slide'));
+      if (!slides.length) return;
+      let currentIndex = 0;
+      setInterval(() => {
+        const nextIndex = (currentIndex + 1) % slides.length;
+        const prevSlide = slides[currentIndex];
+        const nextSlide = slides[nextIndex];
+        nextSlide.classList.remove('is-zooming', 'is-prev');
+        void nextSlide.offsetWidth;
+        nextSlide.classList.add('is-zooming', 'is-active');
+        prevSlide.classList.remove('is-active');
+        prevSlide.classList.add('is-prev');
+        setTimeout(() => {
+          if (!prevSlide.classList.contains('is-active')) prevSlide.classList.remove('is-prev', 'is-zooming');
+        }, 2900);
+        currentIndex = nextIndex;
+      }, 7000);
+    })();
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile drawer
+    const burgerBtn = document.getElementById('burgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileBottomBar = document.getElementById('mobileBottomBar');
+    function setMobileMenuState(isOpen) {
+      mobileMenu.classList.toggle('open', isOpen);
+      burgerBtn.classList.toggle('is-open', isOpen);
+      burgerBtn.setAttribute('aria-expanded', String(isOpen));
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+      if (mobileBottomBar) mobileBottomBar.classList.toggle('is-hidden', isOpen);
+    }
+    burgerBtn.addEventListener('click', () => setMobileMenuState(!mobileMenu.classList.contains('open')));
+    document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', () => setMobileMenuState(false)));
+
+    // Booking modal
+    const modal = document.getElementById('bookingModal');
+    const closeModalBtn = document.getElementById('closeModal');
+    const copyPhoneBtn = document.getElementById('copyPhoneBtn');
+
+    function openModal() {
+      setMobileMenuState(false);
+      if (copyPhoneBtn) copyPhoneBtn.textContent = 'Скопировать номера';
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      if (mobileBottomBar) mobileBottomBar.classList.add('is-hidden');
+    }
+    function closeModal() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+      if (mobileBottomBar) mobileBottomBar.classList.remove('is-hidden');
+    }
+    document.querySelectorAll('[data-open-modal]').forEach(el => {
+      el.addEventListener('click', openModal);
+      if (el.getAttribute('role') === 'button') {
+        el.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(); }
+        });
+      }
+    });
+    closeModalBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+    if (copyPhoneBtn) {
+      copyPhoneBtn.addEventListener('click', async () => {
+        const phonesText = '+7 (988) 320-30-30, +7 (965) 465-01-32';
+        try {
+          await navigator.clipboard.writeText(phonesText);
+          copyPhoneBtn.textContent = 'Номера скопированы';
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = phonesText;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          copyPhoneBtn.textContent = 'Номера скопированы';
+        }
+        setTimeout(() => { copyPhoneBtn.textContent = 'Скопировать номера'; }, 2200);
+      });
+    }
+
+    // Scroll progress & active nav highlight
+    (function initScrollEffects() {
+      const header = document.querySelector('.header');
+      const progressBar = document.getElementById('scrollProgress');
+      const navLinks = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
+      const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+      function onScroll() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        if (progressBar) progressBar.style.width = pct.toFixed(2) + '%';
+        if (header) header.classList.toggle('is-scrolled', scrollTop > 24);
+        let currentId = '';
+        sections.forEach(sec => { if (sec.getBoundingClientRect().top <= 180) currentId = '#' + sec.id; });
+        navLinks.forEach(a => a.classList.toggle('is-current', a.getAttribute('href') === currentId));
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+
+    // Scroll reveal observer + counter animation (supports dynamic menu tabs too)
+    (function initRevealAndCounters() {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function animateCounter(el) {
+        if (el.dataset.counted) return;
+        el.dataset.counted = '1';
+        const target = parseFloat(el.dataset.count);
+        const decimals = parseInt(el.dataset.decimals || '0', 10);
+        if (reduceMotion || isNaN(target)) { el.textContent = target.toFixed(decimals); return; }
+        const duration = 1000;
+        const startTime = performance.now();
+        function step(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = (target * eased).toFixed(decimals);
+          if (progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        window.observeReveals = nodes => nodes.forEach(el => el.classList.add('is-visible'));
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+        document.querySelectorAll('[data-count]').forEach(animateCounter);
+        return;
+      }
+
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            entry.target.querySelectorAll('[data-count]').forEach(animateCounter);
+            if (entry.target.hasAttribute('data-count')) animateCounter(entry.target);
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -28px 0px' });
+
+      window.observeReveals = nodes => {
+        nodes.forEach(el => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.94 && rect.bottom > 0) {
+            requestAnimationFrame(() => el.classList.add('is-visible'));
+          } else {
+            io.observe(el);
+          }
+        });
+      };
+
+      window.observeReveals(document.querySelectorAll('.reveal'));
+      document.querySelectorAll('[data-count]').forEach(c => io.observe(c));
+    })();
+
+    // Subtle sunlit coastal glints
+    (function initSeaGlints() {
+      const canvas = document.getElementById('seaGlintCanvas');
+      if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      let width = 0, height = 0;
+      const count = window.innerWidth < 600 ? 12 : 24;
+      const glints = [];
+
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function createGlint() {
+        const isSeaTone = Math.random() < 0.45;
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: 1.2 + Math.random() * 2.2,
+          vx: (Math.random() - 0.5) * 0.18,
+          vy: -0.06 - Math.random() * 0.14,
+          phase: Math.random() * Math.PI * 2,
+          speed: 0.9 + Math.random() * 1.4,
+          alpha: 0.18 + Math.random() * 0.24,
+          color: isSeaTone ? [78, 144, 160] : [208, 158, 92]
+        };
+      }
+
+      resize();
+      for (let i = 0; i < count; i++) glints.push(createGlint());
+      window.addEventListener('resize', resize, { passive: true });
+
+      let t = 0;
+      function draw() {
+        if (document.hidden) { requestAnimationFrame(draw); return; }
+        t += 0.014;
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < glints.length; i++) {
+          const g = glints[i];
+          g.x += g.vx + Math.sin(t * 0.6 + g.phase) * 0.12;
+          g.y += g.vy;
+          if (g.y < -15) { g.y = height + 15; g.x = Math.random() * width; }
+          if (g.x < -15) g.x = width + 15;
+          if (g.x > width + 15) g.x = -15;
+
+          const a = g.alpha * (0.45 + 0.55 * Math.sin(t * g.speed + g.phase));
+          const [r, gr, b] = g.color;
+          const grad = ctx.createRadialGradient(g.x, g.y, 0, g.x, g.y, g.r * 3.8);
+          grad.addColorStop(0, `rgba(${r}, ${gr}, ${b}, ${a.toFixed(3)})`);
+          grad.addColorStop(1, `rgba(${r}, ${gr}, ${b}, 0)`);
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(g.x, g.y, g.r * 3.8, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        requestAnimationFrame(draw);
+      }
+      requestAnimationFrame(draw);
+    })();
+  </script>
+</body>
+</html>
